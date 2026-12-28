@@ -1,0 +1,31 @@
+# Секрети и локални конфигурации
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Theos артефакти и пакети
+.theos/
+obj/
+packages/
+*.deb
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS и редакторски файлове
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Логове и временни файлове
+*.log
+test_smsf

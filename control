@@ -1,0 +1,9 @@
+Package: com.borkomario.smsfixer
+Name: SMS Fixer
+Depends: mobilesubstrate
+Version: 0.0.1-1
+Architecture: iphoneos-arm
+Description: Reroutes failed or relay-mapped MobileSMS messages for iPhone 2G.
+Maintainer: Borko Mario
+Author: Borko Mario
+Section: Tweaks
