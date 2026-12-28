@@ -29,3 +29,5 @@ Thumbs.db
 # Логове и временни файлове
 *.log
 test_smsf
+package.json
+package-lock.json
